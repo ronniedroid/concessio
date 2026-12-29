@@ -18,8 +18,6 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
-using Gee;
-
 [GtkTemplate (ui = "/io/github/ronniedroid/concessio/window.ui")]
 public class Concessio.Window : Adw.ApplicationWindow {
     [GtkChild]
