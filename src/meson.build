@@ -15,7 +15,6 @@ concessio_deps = [
   dependency('gobject-2.0'),
   dependency('gtk4'),
   dependency('libadwaita-1', version: '>= 1.4'),
-  dependency('gee-0.8'),
   valac.find_library('posix')
 ]
 
